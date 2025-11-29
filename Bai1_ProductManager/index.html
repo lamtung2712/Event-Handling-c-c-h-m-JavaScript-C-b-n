@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Quản lý Sản phẩm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <h1>Quản lý Sản phẩm</h1>
+
+  <div class="form-row">
+    <label>Tên sản phẩm:</label>
+    <input type="text" id="productName">
+    <label>Giá:</label>
+    <input type="number" id="productPrice">
+    <button id="addProductBtn">Thêm sản phẩm</button>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th>STT</th>
+        <th>Tên</th>
+        <th>Giá</th>
+        <th>Hành động</th>
+      </tr>
+    </thead>
+    <tbody id="productBody">
+    </tbody>
+  </table>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
